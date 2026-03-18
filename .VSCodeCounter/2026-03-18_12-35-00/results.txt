@@ -1,0 +1,96 @@
+Date : 2026-03-18 12:35:00
+Directory : c:\Users\ADMIN\Desktop\portfolio
+Total : 54 files,  9233 codes, 359 comments, 506 blanks, all 10098 lines
+
+Languages
++--------------------+------------+------------+------------+------------+------------+
+| language           | files      | code       | comment    | blank      | total      |
++--------------------+------------+------------+------------+------------+------------+
+| JSON               |          4 |      4,136 |          4 |          8 |      4,148 |
+| HTML               |          2 |      1,938 |        293 |         90 |      2,321 |
+| PostCSS            |          2 |      1,538 |         19 |        244 |      1,801 |
+| TypeScript JSX     |         12 |      1,198 |         28 |        115 |      1,341 |
+| XML                |         27 |        247 |          7 |         21 |        275 |
+| Markdown           |          1 |         60 |          0 |         14 |         74 |
+| TypeScript         |          2 |         59 |          7 |         11 |         77 |
+| JavaScript         |          3 |         50 |          1 |          2 |         53 |
+| JSON with Comments |          1 |          7 |          0 |          1 |          8 |
++--------------------+------------+------------+------------+------------+------------+
+
+Directories
++----------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+| path                                                                                         | files      | code       | comment    | blank      | total      |
++----------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+| .                                                                                            |         54 |      9,233 |        359 |        506 |     10,098 |
+| . (Files)                                                                                    |         11 |      4,271 |          6 |         28 |      4,305 |
+| public                                                                                       |          2 |         25 |          0 |          1 |         26 |
+| src                                                                                          |         41 |      4,937 |        353 |        477 |      5,767 |
+| src (Files)                                                                                  |          4 |      1,621 |         23 |        257 |      1,901 |
+| src\assets                                                                                   |         26 |      2,147 |        300 |        109 |      2,556 |
+| src\assets (Files)                                                                           |          1 |      1,925 |        293 |         89 |      2,307 |
+| src\assets\images                                                                            |         25 |        222 |          7 |         20 |        249 |
+| src\assets\images\illustration                                                               |         25 |        222 |          7 |         20 |        249 |
+| src\components                                                                               |         10 |      1,115 |         24 |        102 |      1,241 |
+| src\types                                                                                    |          1 |         54 |          6 |          9 |         69 |
++----------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+
+Files
++----------------------------------------------------------------------------------------------+--------------------+------------+------------+------------+------------+
+| filename                                                                                     | language           | code       | comment    | blank      | total      |
++----------------------------------------------------------------------------------------------+--------------------+------------+------------+------------+------------+
+| c:\Users\ADMIN\Desktop\portfolio\README.md                                                   | Markdown           |         60 |          0 |         14 |         74 |
+| c:\Users\ADMIN\Desktop\portfolio\eslint.config.js                                            | JavaScript         |         22 |          0 |          2 |         24 |
+| c:\Users\ADMIN\Desktop\portfolio\index.html                                                  | HTML               |         13 |          0 |          1 |         14 |
+| c:\Users\ADMIN\Desktop\portfolio\package-lock.json                                           | JSON               |      4,056 |          0 |          1 |      4,057 |
+| c:\Users\ADMIN\Desktop\portfolio\package.json                                                | JSON               |         34 |          0 |          1 |         35 |
+| c:\Users\ADMIN\Desktop\portfolio\postcss.config.js                                           | JavaScript         |          6 |          0 |          0 |          6 |
+| c:\Users\ADMIN\Desktop\portfolio\public\favicon.svg                                          | XML                |          1 |          0 |          0 |          1 |
+| c:\Users\ADMIN\Desktop\portfolio\public\icons.svg                                            | XML                |         24 |          0 |          1 |         25 |
+| c:\Users\ADMIN\Desktop\portfolio\src\App.css                                                 | PostCSS            |          0 |          0 |          1 |          1 |
+| c:\Users\ADMIN\Desktop\portfolio\src\App.tsx                                                 | TypeScript JSX     |         77 |          4 |         11 |         92 |
+| c:\Users\ADMIN\Desktop\portfolio\src\assets\images\illustration\Mongoose.js.svg              | XML                |          4 |          0 |          1 |          5 |
+| c:\Users\ADMIN\Desktop\portfolio\src\assets\images\illustration\angular.svg                  | XML                |         11 |          1 |          3 |         15 |
+| c:\Users\ADMIN\Desktop\portfolio\src\assets\images\illustration\bootstrap.svg                | XML                |          4 |          0 |          1 |          5 |
+| c:\Users\ADMIN\Desktop\portfolio\src\assets\images\illustration\c-sharp.svg                  | XML                |          1 |          0 |          0 |          1 |
+| c:\Users\ADMIN\Desktop\portfolio\src\assets\images\illustration\css.svg                      | XML                |          4 |          0 |          1 |          5 |
+| c:\Users\ADMIN\Desktop\portfolio\src\assets\images\illustration\ejs-svgrepo-com.svg          | XML                |          2 |          0 |          0 |          2 |
+| c:\Users\ADMIN\Desktop\portfolio\src\assets\images\illustration\git.svg                      | XML                |          1 |          0 |          0 |          1 |
+| c:\Users\ADMIN\Desktop\portfolio\src\assets\images\illustration\html.svg                     | XML                |         10 |          0 |          1 |         11 |
+| c:\Users\ADMIN\Desktop\portfolio\src\assets\images\illustration\icons8-indeed(1).svg         | XML                |          1 |          0 |          0 |          1 |
+| c:\Users\ADMIN\Desktop\portfolio\src\assets\images\illustration\icons8-indeed.svg            | XML                |          1 |          0 |          0 |          1 |
+| c:\Users\ADMIN\Desktop\portfolio\src\assets\images\illustration\java.svg                     | XML                |          8 |          0 |          1 |          9 |
+| c:\Users\ADMIN\Desktop\portfolio\src\assets\images\illustration\jquery.svg                   | XML                |          3 |          0 |          1 |          4 |
+| c:\Users\ADMIN\Desktop\portfolio\src\assets\images\illustration\js.svg                       | XML                |          1 |          0 |          0 |          1 |
+| c:\Users\ADMIN\Desktop\portfolio\src\assets\images\illustration\mongodb.svg                  | XML                |         24 |          0 |          1 |         25 |
+| c:\Users\ADMIN\Desktop\portfolio\src\assets\images\illustration\mysql.svg                    | XML                |         14 |          0 |          1 |         15 |
+| c:\Users\ADMIN\Desktop\portfolio\src\assets\images\illustration\nodejs.svg                   | XML                |         72 |          0 |          1 |         73 |
+| c:\Users\ADMIN\Desktop\portfolio\src\assets\images\illustration\postgresql.svg               | XML                |          2 |          0 |          0 |          2 |
+| c:\Users\ADMIN\Desktop\portfolio\src\assets\images\illustration\python.svg                   | XML                |          5 |          0 |          1 |          6 |
+| c:\Users\ADMIN\Desktop\portfolio\src\assets\images\illustration\react-router-svgrepo-com.svg | XML                |          9 |          1 |          2 |         12 |
+| c:\Users\ADMIN\Desktop\portfolio\src\assets\images\illustration\react.svg                    | XML                |          1 |          0 |          0 |          1 |
+| c:\Users\ADMIN\Desktop\portfolio\src\assets\images\illustration\redux-logo-svgrepo-com.svg   | XML                |          2 |          0 |          0 |          2 |
+| c:\Users\ADMIN\Desktop\portfolio\src\assets\images\illustration\rest-api-blue-logo-22098.svg | XML                |         23 |          0 |          1 |         24 |
+| c:\Users\ADMIN\Desktop\portfolio\src\assets\images\illustration\springboot.svg               | XML                |          1 |          0 |          0 |          1 |
+| c:\Users\ADMIN\Desktop\portfolio\src\assets\images\illustration\typescript.svg               | XML                |          8 |          0 |          0 |          8 |
+| c:\Users\ADMIN\Desktop\portfolio\src\assets\images\illustration\ui-ux.svg                    | XML                |         10 |          5 |          4 |         19 |
+| c:\Users\ADMIN\Desktop\portfolio\src\assets\index.html                                       | HTML               |      1,925 |        293 |         89 |      2,307 |
+| c:\Users\ADMIN\Desktop\portfolio\src\components\Carousel.tsx                                 | TypeScript JSX     |         46 |          0 |          6 |         52 |
+| c:\Users\ADMIN\Desktop\portfolio\src\components\Contact.tsx                                  | TypeScript JSX     |        145 |          5 |         18 |        168 |
+| c:\Users\ADMIN\Desktop\portfolio\src\components\Cursor.tsx                                   | TypeScript JSX     |         60 |          0 |         10 |         70 |
+| c:\Users\ADMIN\Desktop\portfolio\src\components\Footer.tsx                                   | TypeScript JSX     |         70 |          4 |          8 |         82 |
+| c:\Users\ADMIN\Desktop\portfolio\src\components\Hero.tsx                                     | TypeScript JSX     |        130 |          2 |          8 |        140 |
+| c:\Users\ADMIN\Desktop\portfolio\src\components\Loader.tsx                                   | TypeScript JSX     |         18 |          0 |          5 |         23 |
+| c:\Users\ADMIN\Desktop\portfolio\src\components\Navbar.tsx                                   | TypeScript JSX     |         81 |          2 |          8 |         91 |
+| c:\Users\ADMIN\Desktop\portfolio\src\components\Projects.tsx                                 | TypeScript JSX     |        238 |          3 |         15 |        256 |
+| c:\Users\ADMIN\Desktop\portfolio\src\components\Resume.tsx                                   | TypeScript JSX     |        260 |          8 |         21 |        289 |
+| c:\Users\ADMIN\Desktop\portfolio\src\components\Services.tsx                                 | TypeScript JSX     |         67 |          0 |          3 |         70 |
+| c:\Users\ADMIN\Desktop\portfolio\src\index.css                                               | PostCSS            |      1,538 |         19 |        243 |      1,800 |
+| c:\Users\ADMIN\Desktop\portfolio\src\main.tsx                                                | TypeScript JSX     |          6 |          0 |          2 |          8 |
+| c:\Users\ADMIN\Desktop\portfolio\src\types\index.ts                                          | TypeScript         |         54 |          6 |          9 |         69 |
+| c:\Users\ADMIN\Desktop\portfolio\tailwind.config.js                                          | JavaScript         |         22 |          1 |          0 |         23 |
+| c:\Users\ADMIN\Desktop\portfolio\tsconfig.app.json                                           | JSON               |         24 |          2 |          3 |         29 |
+| c:\Users\ADMIN\Desktop\portfolio\tsconfig.json                                               | JSON with Comments |          7 |          0 |          1 |          8 |
+| c:\Users\ADMIN\Desktop\portfolio\tsconfig.node.json                                          | JSON               |         22 |          2 |          3 |         27 |
+| c:\Users\ADMIN\Desktop\portfolio\vite.config.ts                                              | TypeScript         |          5 |          1 |          2 |          8 |
+| Total                                                                                        |                    |      9,233 |        359 |        506 |     10,098 |
++----------------------------------------------------------------------------------------------+--------------------+------------+------------+------------+------------+
